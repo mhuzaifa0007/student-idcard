@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #A0430A, #df9465);
+  color:#A0430A;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  background-color: #DFE8E6;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+label {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #A0430A;
+  color: #DFE8E6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #131414;
+}
+
+/* Card Section */
+.card-section {
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.id-card {
+  /* background: linear-gradient(145deg, #5f4b30, #ddd5d3);
+  color: #000000;
+  border-radius: 15px;
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2); */
+  position: relative;
+  z-index: 2;
+  width: 150%;
+  height: 100%;
+  max-width: 400px;
+  padding: 40px 30px;
+  text-align: center;
+  background: #A0430A;
+  border-radius: 16px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(209, 1, 1, 0.2);
+  box-shadow: 0 8px 25px rgba(172, 34, 34, 0.3);
+  transition: all 0.3s ease-in-out; 
+  color: #DFE8E6;
+  
+}
+
+.id-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.808);
+}
+
+.id-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 25px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
